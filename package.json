@@ -1,0 +1,36 @@
+{
+  "name": "obsidian-repdf-plugin",
+  "version": "1.0.0",
+  "description": "Obsidian PDF Highlighting & Extraction Plugin for Researchers",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit false && node esbuild.config.mjs production",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:path": "vitest run tests/pathUtils.test.ts",
+    "test:export": "vitest run tests/markdownExporter.test.ts",
+    "test:labels": "vitest run tests/labelPresetStore.test.ts",
+    "test:storage": "vitest run tests/highlightStore.test.ts"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "pdf",
+    "highlight",
+    "extract",
+    "research"
+  ],
+  "author": "Logan",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
+    "jsdom": "^24.0.0",
+    "obsidian": "^1.5.0",
+    "tslib": "^2.6.2",
+    "typescript": "^5.3.3",
+    "vitest": "^1.3.1"
+  }
+}

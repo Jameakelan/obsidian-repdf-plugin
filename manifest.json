@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-repdf-plugin",
+  "name": "RePDF",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Highlight PDFs, tag with key:value labels, and export to Markdown.",
+  "author": "Logan",
+  "authorUrl": "https://github.com/logan",
+  "isDesktopOnly": false
+}
